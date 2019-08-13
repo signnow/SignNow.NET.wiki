@@ -14,4 +14,5 @@ Open Visual Studio -> Tools -> Options -> Text Editor:
 **Run Code-Analyzer from Command Promt:**
 
 Open **Developer Command Promt**,  go to project folder, enter command:
+
 `msbuild SignNow.Net.csproj /target:rebuild /verbosity:minimal`
