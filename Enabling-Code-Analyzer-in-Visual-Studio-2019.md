@@ -9,3 +9,9 @@ https://marketplace.visualstudio.com/items?itemName=VisualStudioPlatformTeam.Mic
 Open Visual Studio -> Tools -> Options -> Text Editor:
  - C#    -> Advanced -> enable option "**Enable full solution analysis**"
  - Basic -> Advanced -> enable option "**Enable full solution analysis**"
+
+
+**Run Code-Analyzer from Command Promt:**
+
+Open **Developer Command Promt**,  go to project folder, enter command:
+`msbuild SignNow.Net.csproj /target:rebuild /verbosity:minimal`
